@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  session_code: MyString
+  start_date: 2025-11-24 14:00:29
+  finished: false
+  user: one
+
+two:
+  name: MyString
+  session_code: MyString
+  start_date: 2025-11-24 14:00:29
+  finished: false
+  user: two
