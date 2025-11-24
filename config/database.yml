@@ -89,6 +89,7 @@ production:
     <<: *default
     database: anotatutti_production
     username: anotatutti
+    url: <%= ENV["DATABASE_URL"] %>
     password: <%= ENV["ANOTATUTTI_DATABASE_PASSWORD"] %>
   cache:
     <<: *primary_production
